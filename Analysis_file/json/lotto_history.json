@@ -1,6 +1,19 @@
 {
-  "total_rounds": 1249,
+  "total_rounds": 1250,
   "history": [
+    {
+      "round": 1254,
+      "draw_date": "20261212",
+      "numbers": [
+        24,
+        33,
+        36,
+        39,
+        41,
+        43
+      ],
+      "bonus": 23
+    },
     {
       "round": 1253,
       "draw_date": "20261205",
